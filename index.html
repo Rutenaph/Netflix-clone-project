@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix – Watch TV Shows Online, Watch Movies Online</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Page‑specific styles -->
+    <style>
+      /* Base */
+      body {
+        background-color: #000;
+        color: #fff;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      }
+      a {
+        text-decoration: none;
+      }
+      /* Hero section overlay */
+      .hero {
+        position: relative;
+        min-height: 80vh;
+        background: url("https://raw.githubusercontent.com/netflix/ui-assets/main/hero-bg.jpg")
+          center/cover no-repeat;
+      }
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.6);
+      }
+      .hero > .container {
+        position: relative;
+        z-index: 2;
+      }
+      /* Accordion overrides */
+      .accordion-button {
+        background-color: #303030;
+        color: #fff;
+        font-size: 1.25rem;
+      }
+      .accordion-button:not(.collapsed) {
+        background-color: #303030;
+        color: #fff;
+      }
+      .accordion-body {
+        background-color: #303030;
+        font-size: 1.1rem;
+        color: #fff;
+      }
+      /* Footer links */
+      .footer-link {
+        color: #b3b3b3;
+        font-size: 0.875rem;
+      }
+      .footer-link:hover {
+        text-decoration: underline;
+        color: #b3b3b3;
+      }
+      /* Utility */
+      .section-divider {
+        border-top: 8px solid #222;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-transparent py-3">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img
+            src="https://th.bing.com/th/id/OIP.WM5muKvUQvDfm0_bYjAQywHaEo?rs=1&pid=ImgDetMain&cb=idpwebpc2"
+            alt="Netflix Logo"
+            width="750"
+          />
+        </a>
+        <div class="d-flex align-items-center ms-auto gap-3">
+          <select
+            class="form-select bg-transparent text-white border-light"
+            style="width: 130px"
+          >
+            <option selected>English</option>
+            <option value="hi">हिन्दी</option>
+          </select>
+          <a href="#" class="btn btn-danger rounded-0 px-3">Sign&nbsp;In</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero / Get Started -->
+    <header class="hero d-flex align-items-center text-center">
+      <div class="container">
+        <h1 class="display-4 fw-bold">Unlimited movies, TV shows and more.</h1>
+        <h4 class="fw-normal mb-4">Watch anywhere. Cancel anytime.</h4>
+        <p class="lead mb-4">
+          Ready to watch? Enter your email to create or restart your membership.
+        </p>
+        <form class="row gx-2 justify-content-center">
+          <div class="col-10 col-md-6 col-lg-4">
+            <input
+              type="email"
+              class="form-control form-control-lg"
+              placeholder="Email address"
+              required
+            />
+          </div>
+          <div class="col-10 col-md-auto mt-3 mt-md-0">
+            <button type="submit" class="btn btn-danger btn-lg w-100">
+              Get Started &gt;
+            </button>
+          </div>
+        </form>
+      </div>
+    </header>
+
+    <!-- Categories -->
+    <section class="section-divider"></section>
+    <section class="container py-5">
+      <!-- 1 -->
+      <div class="row align-items-center py-4">
+        <div class="col-md-6">
+          <h2 class="fw-bold mb-3">Enjoy on your TV.</h2>
+          <p class="fs-5">
+            Watch on smart TV, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray
+            players and more.
+          </p>
+        </div>
+        <div class="col-md-6 text-center">
+          <img
+            src="https://images.unsplash.com/photo-1739343338040-2dae68f6bdf5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8dGVsZXZpc2lvbiUyMGljb258ZW58MHx8MHx8fDA%3D"
+            width="50"
+            class="img-fluid"
+            alt="TV"
+          />
+        </div>
+      </div>
+      <!-- 2 -->
+      <div class="row align-items-center flex-md-row-reverse py-4">
+        <div class="col-md-6">
+          <h2 class="fw-bold mb-3">Download your shows to watch offline.</h2>
+          <p class="fs-5">
+            Save your favourites easily and always have something to watch.
+          </p>
+        </div>
+        <div class="col-md-6 text-center">
+          <img
+            src="https://images.unsplash.com/photo-1608244974170-68e9de466fe0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bW9iaWxlJTIwaWNvbnxlbnwwfHwwfHx8MA%3D%3D"
+            width="50"
+            class="img-fluid"
+            alt="Mobile"
+          />
+        </div>
+      </div>
+      <!-- 3 -->
+      <div class="row align-items-center py-4">
+        <div class="col-md-6">
+          <h2 class="fw-bold mb-3">Watch everywhere.</h2>
+          <p class="fs-5">
+            Stream unlimited movies and TV shows on your phone, tablet, laptop,
+            and TV.
+          </p>
+        </div>
+        <div class="col-md-6 text-center">
+          <img
+            src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGljb258ZW58MHx8MHx8fDA%3D"
+            width="50"
+            class="img-fluid"
+            alt="Device pile"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-divider"></section>
+    <section class="py-5 bg-black">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4">Frequently Asked Questions</h2>
+        <div class="accordion accordion-flush" id="faqAccordion">
+          <!-- Item 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="flush-headingOne">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseOne"
+              >
+                What is Netflix?
+              </button>
+            </h2>
+            <div
+              id="flush-collapseOne"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Netflix is a streaming service that offers a wide variety of
+                award‑winning TV shows, movies, anime, documentaries and more —
+                on thousands of internet‑connected devices.
+              </div>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="flush-headingTwo">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseTwo"
+              >
+                How much does Netflix cost?
+              </button>
+            </h2>
+            <div
+              id="flush-collapseTwo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Watch Netflix on your smartphone, tablet, smart TV, laptop, or
+                streaming device, all for one fixed monthly fee. Plans range
+                from ₹149 to ₹649 a month. No extra costs, no contracts.
+              </div>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="flush-headingThree">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseThree"
+              >
+                Where can I watch?
+              </button>
+            </h2>
+            <div
+              id="flush-collapseThree"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Watch anywhere, anytime. Sign in with your Netflix account to
+                watch instantly on the web at netflix.com from your personal
+                computer or on any internet‑connected device that offers the
+                Netflix app.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="section-divider"></footer>
+    <footer class="bg-black text-secondary pt-5 pb-3">
+      <div class="container">
+        <p class="mb-4 fs-6">
+          Questions? Call
+          <a href="tel:000-800-040-1843" class="footer-link"
+            >000‑800‑040‑1843</a
+          >
+        </p>
+        <div class="row row-cols-2 row-cols-md-4 g-3 mb-4">
+          <div class="col"><a href="#" class="footer-link">FAQ</a></div>
+          <div class="col"><a href="#" class="footer-link">Help Centre</a></div>
+          <div class="col"><a href="#" class="footer-link">Account</a></div>
+          <div class="col">
+            <a href="#" class="footer-link">Media Centre</a>
+          </div>
+          <div class="col">
+            <a href="#" class="footer-link">Investor Relations</a>
+          </div>
+          <div class="col"><a href="#" class="footer-link">Jobs</a></div>
+          <div class="col">
+            <a href="#" class="footer-link">Ways to Watch</a>
+          </div>
+          <div class="col">
+            <a href="#" class="footer-link">Terms of Use</a>
+          </div>
+          <div class="col"><a href="#" class="footer-link">Privacy</a></div>
+          <div class="col">
+            <a href="#" class="footer-link">Cookie Preferences</a>
+          </div>
+          <div class="col">
+            <a href="#" class="footer-link">Corporate Information</a>
+          </div>
+          <div class="col"><a href="#" class="footer-link">Contact Us</a></div>
+        </div>
+        <select
+          class="form-select bg-transparent text-secondary border-light mb-3"
+          style="width: 130px"
+        >
+          <option selected>English</option>
+          <option>हिन्दी</option>
+        </select>
+        <p class="fs-6">Netflix India</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
